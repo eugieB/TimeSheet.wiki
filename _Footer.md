@@ -1,0 +1,2 @@
+### Take Breaks: 
+Eat fast food that is in the canteen don't disturb the local workers. Taking pictures is allowed, enjoy using your phones but there is no telephone. Ask Euegene for everything that is not good for you. 
